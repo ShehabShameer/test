@@ -2,6 +2,10 @@
 
 This file provides guidance to WARP (warp.dev) when working with code in this repository.
 
+@./guideline/base-rules.md
+@./guideline/tech-stack.md
+@./guideline/security.md
+
 ## Project snapshot
 - This is a small Python 3.12 CLI project.
 - The current executable entrypoint is `main.py`.
